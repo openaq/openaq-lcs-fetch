@@ -3,7 +3,7 @@
     "provider": "aernode",
     "frequency": "hour",
     "secretKey": "aernode-secrets",
-    "active": true,
+    "active": false,
     "meta": {
         "url": "https://api.aernode.io"
     }
