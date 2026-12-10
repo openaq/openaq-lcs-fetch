@@ -20,6 +20,7 @@ class Measurand {
         return (
             {
                 ppb: ['ppm', (val) => val / 1000],
+                'mg/m3->ug/m3': ['µg/m³', (val) => val * 1000],
                 'ng/m³': ['µg/m³', (val) => val / 1000],
                 pp100ml: ['particles/cm³', (val) => val / 100],
                 'pa': ['hPa', (val) => val / 100]
