@@ -28,7 +28,7 @@ class CPCBBucket {
         this._measures = null;
         this.gateways = {};
         this.parameters = {
-            'CO': ['co', 'mg/m3'],
+            'CO': ['co', 'mg/m3->ug/m3'],
             'NO': ['no', 'ug/m3'],
             'NO2': ['no2', 'ug/m3'],
             'NOX': ['nox', 'ppbx'], // renamed to avoid the normalizer
